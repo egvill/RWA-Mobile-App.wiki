@@ -1,2 +1,2 @@
 ---
-**RemnaAdmin** · iOS-приложение для управления [Remnawave](https://github.com/remnawave) · 🇺🇸 English | 🇷🇺 Русский
+**RWA** · приложение для управления [Remnawave](https://github.com/remnawave) · 🇺🇸 English | 🇷🇺 Русский
