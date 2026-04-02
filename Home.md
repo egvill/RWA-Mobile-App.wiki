@@ -32,18 +32,6 @@
 
 - iOS 17.0+ / Android 8+
 
-### Технологии
-
-| Компонент | Технология |
-|-----------|------------|
-| UI | SwiftUI + Combine |
-| Аналитика | Firebase Analytics |
-| Push | Firebase Cloud Messaging |
-| Хранение секретов | Keychain (App Group) |
-| Виджеты | WidgetKit + AppIntents |
-| SSH | SwiftTerm |
-| Биометрия | LocalAuthentication |
-
 ### Безопасность
 
 - 🔐 Хранение учётных данных в **Keychain** с общим доступом для расширений
